@@ -13,3 +13,5 @@ Imports:
     ggplot2,
     magrittr,
     tidyr
+URL: https://github.com/SudiptaPal0709/ierd
+BugReports: https://github.com/SudiptaPal0709/ierd/issues
