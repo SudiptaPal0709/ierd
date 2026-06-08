@@ -1,0 +1,15 @@
+Package: ierd
+Title: Inverted Exponentiated Rayleigh Distribution Tools
+Version: 0.0.0.9000
+Authors@R: 
+    person("Sudipta", "Pal", , "sudiptapal0709@gmail.com", role = c("aut", "cre"))
+Description: Provides the density, distribution function, quantile function, random generation, and visualization tools for the Inverted Exponentiated Rayleigh Distribution.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Imports: 
+    dplyr,
+    ggplot2,
+    magrittr,
+    tidyr
